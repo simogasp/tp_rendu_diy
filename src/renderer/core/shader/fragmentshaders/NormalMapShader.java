@@ -26,9 +26,9 @@ public class NormalMapShader implements FragmentShader {
             return new FragmentOutput(Color.BLACK);
         }
 
-        double r = 0.5 * (n.getX() + 1.0);
-        double g = 0.5 * (n.getY() + 1.0);
-        double b = 0.5 * (n.getZ() + 1.0);
+        final double r = 0.5 * (n.getX() + 1.0);
+        final double g = 0.5 * (n.getY() + 1.0);
+        final double b = 0.5 * (n.getZ() + 1.0);
 
         return new FragmentOutput(
             new Color(
