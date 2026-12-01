@@ -31,7 +31,7 @@ public final class Interpolation {
         final int x2 = v2.getX();
         final int y2 = v2.getY();
         final int x = f.getX();
-        final int y = f.getY(); // was an x ?? maybe it was on purpose ??
+        final int y = f.getY();
 
         // corner case in which the two vertices are the same
         double alpha = middleDoubleValue;
